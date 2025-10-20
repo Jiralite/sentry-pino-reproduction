@@ -1,0 +1,14 @@
+{
+  "name": "@jiralite/sentry-pino-log-test",
+  "type": "module",
+  "scripts": {
+    "start": "node --import ./source/sentry.ts source/index.ts"
+  },
+  "dependencies": {
+    "@sentry/node": "^10.20.0",
+    "pino": "^9.14.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
